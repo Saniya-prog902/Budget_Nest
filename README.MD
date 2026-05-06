@@ -45,9 +45,11 @@ This project was developed as part of a Python Full Stack Development Internship
 
 ## Project Structure
 
+```bash
 BudgetNest/
 │
 ├── family/
+│
 ├── templates/
 │   ├── addmember.html
 │   ├── familydata.html
@@ -59,9 +61,11 @@ BudgetNest/
 │   └── navbar.html
 │
 ├── static/
+│
 ├── db.sqlite3
 ├── manage.py
-└─ requirements.txt
+└── requirements.txt
+```
 
 ---
 
