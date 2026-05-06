@@ -61,7 +61,8 @@ BudgetNest/
 ├── static/
 ├── db.sqlite3
 ├── manage.py
-└── requirements.txt
+└
+── requirements.txt
 
 ---
 
