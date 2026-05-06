@@ -17,7 +17,7 @@ This project was developed as part of a Python Full Stack Development Internship
 - Yearly Expense Reports
 - Total Expense Calculation
 - Reusable Navbar using Django Template Language (DTL)
-- Database Integration using SQLite
+- Database Integration using MySQL
 - Responsive UI Design
 
 ---
@@ -34,10 +34,10 @@ This project was developed as part of a Python Full Stack Development Internship
 - Django Framework
 
 ### Database
-- SQLite
+- MySQL
 
 ### Tools & Platforms
-- VS Code
+- PyCharm 
 - GitHub
 - Django ORM
 
