@@ -73,7 +73,7 @@ BudgetNest/
 
 ### Step 1: Clone the Repository
 
-git clone https://github.com/yourusername/BudgetNest-Expense-Tracker.git
+git clone https://github.com/DayyanTamboli/BudgetNest-Expense-Tracker.git
 
 ### Step 2: Navigate to Project Directory
 
