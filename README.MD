@@ -182,9 +182,8 @@ Add project screenshots here:
 
 ## Author
 
-Dayyan Tamboli  
+Saniya Dange   
 B.Tech Electronics & Computer Engineering Student  
-Python Full Stack Developer Intern
 
 ---
 
